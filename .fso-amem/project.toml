@@ -1,0 +1,6 @@
+[project]
+name = "ujang-kernel-ubuntu-v5-5"
+slug = "ujang-kernel-ubuntu-v5-5"
+
+[amem]
+server = "https://amem.flusci.org"
